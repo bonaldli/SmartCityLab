@@ -1,10 +1,10 @@
 ---
 # Display name
-title: Nelson Bighetti
+title: Ziyue Li
 
 # Full Name (for SEO)
-first_name: Nelson
-last_name: Bighetti
+first_name: Ziyue
+last_name: Li
 
 # Is this the primary user of the site?
 superuser: true
